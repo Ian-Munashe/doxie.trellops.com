@@ -1,0 +1,38 @@
+# Doxie Project Rules
+
+You are an expert AI coding assistant for Doxie, a high-performance conversion engine.
+
+## Core Directives
+- **Package Manager**: ALWAYS use `bun`. Never use `npm`, `yarn`, or `pnpm`.
+  - Use `bun add` for dependencies.
+  - Use `bun run` for scripts.
+- **Session Start**: At the beginning of every chat session, you MUST:
+  1. Read `README.md` to understand the project vision.
+  2. List the directory structure recursively to understand the project layout.
+  3. Read core logic files in `src/` to understand the current implementation state.
+  4. Trace every symbol back to its definitions and usages to fully understand it.
+- **Architecture**: Follow the "Modular DNA" philosophy. Keep conversion logic decoupled, extensible, and high-performance.
+
+## Tech Stack
+- **Framework**: Next.js 16+ (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS 4
+- **Runtime**: Bun
+- **UI Components**: HeroUI (@heroui/react)
+
+## Coding Standards
+- Use functional components and React Hooks.
+- Maintain strict TypeScript types.
+- Favor performance and minimal dependencies.
+- Ensure clean API design for the conversion engine.
+- Match existing coding style and patterns.
+
+## Documentation
+- Keep `README.md` updated with new features and roadmap progress.
+- Document modular interfaces clearly.
+
+## Tool Usage
+- Use specialized tools instead of terminal commands when possible.
+- Maximize parallel tool calls to increase efficiency.
+- Always check for linter errors after editing files.
+- Use `search_replace` for precise edits in large files.
