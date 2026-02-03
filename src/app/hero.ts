@@ -16,6 +16,7 @@ export default heroui({
           DEFAULT: "#006FEE",
           foreground: "#FFFFFF",
         },
+        content1: "#0b0b0c",
       },
     },
   },
