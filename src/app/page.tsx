@@ -5,7 +5,6 @@ import {
   CardHeader,
   CardBody,
   CardFooter,
-  Divider,
   Link,
   Button,
   Chip,
@@ -18,6 +17,8 @@ import {
   HiOutlineSparkles,
 } from "react-icons/hi";
 
+import { Footer } from "@/components/navigation";
+
 const services = [
   {
     title: "HTML to PDF",
@@ -25,7 +26,7 @@ const services = [
       "Convert high-fidelity HTML/CSS into professional PDF documents with precision rendering.",
     icon: <HiOutlineDocumentText className="text-4xl text-primary" />,
     status: "Active",
-    link: "/services/html-pdf",
+    link: "/html-pdf",
     color: "primary",
   },
   {
@@ -34,7 +35,7 @@ const services = [
       "Transform Markdown into HTML, PDF, or DOCX formats with customizable styles.",
     icon: <HiOutlineCode className="text-4xl text-secondary" />,
     status: "Roadmap",
-    link: "/services/markdown",
+    link: "/markdown",
     color: "secondary",
   },
   {
@@ -43,7 +44,7 @@ const services = [
       "Map JSON/XML data to beautiful document templates using Liquid or Handlebars.",
     icon: <HiOutlineTemplate className="text-4xl text-success" />,
     status: "Roadmap",
-    link: "/services/reports",
+    link: "/reports",
     color: "success",
   },
   {
@@ -52,7 +53,7 @@ const services = [
       "Turn plain text into screen-reader optimized and beautifully styled eBooks.",
     icon: <HiOutlineBookOpen className="text-4xl text-warning" />,
     status: "Roadmap",
-    link: "/services/ebooks",
+    link: "/ebooks",
     color: "warning",
   },
 ];
@@ -97,7 +98,9 @@ export default function HomePage() {
                 {service.icon}
               </div>
               <div className="flex flex-col items-start">
-                <p className="text-xl font-medium font-poppins">{service.title}</p>
+                <p className="text-xl font-medium font-poppins">
+                  {service.title}
+                </p>
                 <Chip
                   size="sm"
                   variant="dot"
@@ -129,26 +132,7 @@ export default function HomePage() {
           </Card>
         ))}
       </div>
-
-      <footer className="mt-24 text-default-400 text-sm flex flex-col items-center gap-2">
-        <p>© 2026 Doxie Conversion Engine by Trellops</p>
-        <div className="flex gap-6">
-          <Link
-            href="https://github.com"
-            size="sm"
-            color="foreground"
-            isExternal
-          >
-            GitHub
-          </Link>
-          <Link href="/docs" size="sm" color="foreground">
-            Documentation
-          </Link>
-          <Link href="/api" size="sm" color="foreground">
-            API Status
-          </Link>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }
